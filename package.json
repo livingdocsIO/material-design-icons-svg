@@ -30,8 +30,5 @@
   },
   "devDependencies": {
     "@mdi/svg": "^7.4.47"
-  },
-  "publishConfig": {
-    "provenance": false
   }
 }
