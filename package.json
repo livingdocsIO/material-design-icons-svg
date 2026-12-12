@@ -5,6 +5,9 @@
   "scripts": {
     "download": "node download.js"
   },
+  "publishConfig": {
+    "provenance": false
+  },
   "keywords": [
     "material-design-icons",
     "material-design",
@@ -29,6 +32,8 @@
   },
   "release": {
     "extends": "@livingdocs/semantic-release-presets/npm-github",
-    "branches": ["main"]
+    "branches": [
+      "main"
+    ]
   }
 }
