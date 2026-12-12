@@ -1,0 +1,27 @@
+name: Release
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+  id-token: write
+
+jobs:
+  publish:
+    name: Publish
+    runs-on: self-hosted
+    timeout-minutes: 30
+    concurrency:
+      group: release
+      queue: max
+      cancel-in-progress: false
+    steps:
+      - uses: livingdocsIO/actions/checkout@ff10210e63afe176356fd7b1323913db413cef93
+      - uses: livingdocsIO/actions/setup-node@ff10210e63afe176356fd7b1323913db413cef93
+        with: { node-version: 24 }
+
+      - uses: livingdocsIO/actions/relcut@ff10210e63afe176356fd7b1323913db413cef93

@@ -18,7 +18,7 @@
   "license": "ISC",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/marcbachmann/material-design-icons-svg.git"
+    "url": "git+https://github.com/livingdocsIO/material-design-icons-svg.git"
   },
   "bugs": {
     "url": "https://github.com/marcbachmann/material-design-icons-svg/issues"
@@ -28,6 +28,7 @@
     "@mdi/svg": "^7.4.47"
   },
   "release": {
-    "extends": "@livingdocs/semantic-release-presets/npm-github"
+    "extends": "@livingdocs/semantic-release-presets/npm-github",
+    "branches": ["main"]
   }
 }
