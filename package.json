@@ -2,12 +2,6 @@
   "name": "material-design-icons-svg",
   "version": "2.0.0",
   "description": "Material design icons svgs from materialdesignicons.com",
-  "scripts": {
-    "download": "node download.js"
-  },
-  "publishConfig": {
-    "provenance": false
-  },
   "keywords": [
     "material-design-icons",
     "material-design",
@@ -16,24 +10,28 @@
     "svg",
     "mdi"
   ],
-  "main": "index.js",
-  "author": "Marc Bachmann <marc.brookman@gmail.com>",
-  "license": "ISC",
+  "homepage": "https://github.com/livingdocsIO/material-design-icons-svg#readme",
+  "bugs": {
+    "url": "https://github.com/livingdocsIO/material-design-icons-svg/issues"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/livingdocsIO/material-design-icons-svg.git"
   },
-  "bugs": {
-    "url": "https://github.com/marcbachmann/material-design-icons-svg/issues"
+  "license": "ISC",
+  "author": "Marc Bachmann <marc.brookman@gmail.com>",
+  "type": "commonjs",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
   },
-  "homepage": "https://github.com/marcbachmann/material-design-icons-svg#readme",
+  "scripts": {
+    "download": "node download.js"
+  },
   "devDependencies": {
     "@mdi/svg": "^7.4.47"
   },
-  "release": {
-    "extends": "@livingdocs/semantic-release-presets/npm-github",
-    "branches": [
-      "main"
-    ]
+  "publishConfig": {
+    "provenance": false
   }
 }
