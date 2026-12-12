@@ -24,4 +24,8 @@ jobs:
       - uses: livingdocsIO/actions/setup-node@ff10210e63afe176356fd7b1323913db413cef93
         with: { node-version: 24 }
 
-      - uses: livingdocsIO/actions/relcut@ff10210e63afe176356fd7b1323913db413cef93
+      - id: relcut
+        uses: livingdocsIO/actions/relcut@ff10210e63afe176356fd7b1323913db413cef93
+        with:
+          branches: main
+          publish: npm
