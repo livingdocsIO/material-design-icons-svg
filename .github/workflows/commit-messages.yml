@@ -5,7 +5,7 @@ on:
     types: [opened, synchronize, reopened, edited]
 
 concurrency:
-  group: semantic-release-${{ github.ref }}
+  group: commit-messages-${{ github.ref }}
   cancel-in-progress: true
 
 permissions:
@@ -18,8 +18,9 @@ jobs:
     runs-on: self-hosted
     timeout-minutes: 15
     steps:
-      - uses: livingdocsIO/actions/checkout@ff10210e63afe176356fd7b1323913db413cef93
-      - uses: livingdocsIO/actions/relcut@ff10210e63afe176356fd7b1323913db413cef93
+      - uses: livingdocsIO/actions/checkout@a1f1914c28a41eff6ac716e134b57efd6510d60e
+      - uses: livingdocsIO/actions/relcut@a1f1914c28a41eff6ac716e134b57efd6510d60e
         with:
           command: check
+          branches: main
           check-run-id: ${{ job.check_run_id }}
